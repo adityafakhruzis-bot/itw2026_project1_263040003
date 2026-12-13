@@ -4,7 +4,7 @@ A lightweight, responsive, and minimalist static portfolio website. Built entire
 
 ![Portfolio Preview](./assets/preview.png)
 
-**Live Site:** [adityafakhruzis.dev](https://budisantoso.dev)
+**Live Site:** [adityafakhruzis.github](https://github.com/adityafakhruzis-bot/itw2026_project1_263040003)
 
 ---
 
