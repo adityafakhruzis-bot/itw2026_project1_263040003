@@ -199,15 +199,6 @@ body {
     flex: 1.5;
 }
 
-.section-title {
-    font-family: 'Bebas Neue', 'Inter', sans-serif;
-    font-size: 64px;
-    color: #08519c;
-    letter-spacing: 2px;
-    line-height: 1;
-    margin-bottom: 10px;
-}
-
 .about-content h3 {
     font-size: 20px;
     font-weight: 700;
@@ -215,8 +206,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* [DIUBAH]: Dari '.about-content > p' menjadi '.tab-panel > p' 
-   karena paragraf <p> sekarang dibungkus di dalam .tab-panel */
 .tab-panel > p {
     font-size: 16px;
     line-height: 1.7;
@@ -330,12 +319,20 @@ body {
 .skill {
     min-height: 100vh;
     width: 100%;
-    padding: 100px 15% 60px;
+    padding: 150px 15% 60px;
     background-color: #ffffff;
     color: #333;
-
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+}
+
+.skill-title {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 100px;
+    color: #08519c;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-top: 10px;
 }
 
 .skill-container {
@@ -347,7 +344,7 @@ body {
 .skill-header {
     text-align: center;
     max-width: 600px;
-    margin: 0 auto 50px;
+    margin: 0 auto 30px;
 }
 
 .skill-header p {
@@ -366,7 +363,8 @@ body {
     background-color: #f5f5f5;
     border: 1px solid rgba(8, 81, 156, 0.12);
     border-radius: 16px;
-    padding: 32px 26px;
+    padding: 40px;
+    text-align: center;
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
@@ -394,7 +392,20 @@ body {
 .skill-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.skill-tags img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px solid rgba(8, 81, 156, 0.15);
+    border-radius: 10px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .skill-tags span {
