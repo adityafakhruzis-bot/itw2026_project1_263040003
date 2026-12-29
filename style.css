@@ -13,6 +13,7 @@ body {
     color: #333;
     line-height: 1.6;
     overscroll-behavior: none;
+    scroll-behavior: smooth;
 }
 
 .navbar {
@@ -104,7 +105,6 @@ body {
     z-index: 1;
     pointer-events: none;
 
-    /* Menjalankan animasi bergerak terus-menerus */
     animation: jalan 20s linear infinite;
 }
 
@@ -158,5 +158,109 @@ body {
 }
 
 
+.about {
+    min-height: 100vh; 
+    width: 100%;
+    padding: 100px 15% 60px;
+    background-color: #f5f5f5;
+    color: #333;
+
+    display: flex;
+    align-items: center;
+}
+
+.about-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;   
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-img {
+    flex: 1;
+}
+
+.about-img img {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(8, 81, 156, 0.15);
+    border: 3px solid #ffffff;
+}
+
+
+.about-content {
+    flex: 1.5;
+}
+
+.section-title {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 64px;
+    color: #08519c;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.about-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #08519c;
+    margin-bottom: 20px;
+}
+
+.about-content > p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+/* Grid Biodata Singkat */
+.about-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 30px;
+    padding-top: 20px;
+    border-top: 2px solid rgba(8, 81, 156, 0.15);
+}
+
+.info-item span {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #08519c;
+    display: block;
+}
+
+.info-item p {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+    .about {
+        padding: 80px 8%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .about-img img {
+        margin: 0 auto;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr;
+    }
+}
 
 

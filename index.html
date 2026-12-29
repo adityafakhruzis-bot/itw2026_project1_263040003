@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,45 +7,82 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <nav class="navbar">
-        <a href="#" class="nav-name">
+        <a href="#hero" class="nav-name">
             <img src="img/bds.png" alt="logo">
         </a>
         <ul class="nav-menu">
-            <li><a href="">Hero</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Skill</a></li>
-            <li><a href="#">Project</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#hero">Hero</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
-    <script>
-    const navbar = document.querySelector('.navbar');
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-wm">
+                <span>DEVELOPER &bull; MODDER &bull; DIGITAL ART &bull; 3D MODELING &bull;</span>
+                <span>DEVELOPER &bull; MODDER &bull; DIGITAL ART &bull; 3D MODELING &bull;</span>
+            </div>
+            <p class="hero-role">Mahasiswa Teknik Informatika &bull; Universitas Pasundan</p>
+            <h1 class="hero-text">
+                ADITYA<br>FAKHRUZI
+            </h1>
+            <img src="img/dit.png" alt="Foto Aditya" class="hero-img">
+        </section>
 
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-    });
-</script>
+        <section class="about" id="about">
+            <div class="about-container">
+                <div class="about-img">
+                    <img src="img/peace.png" alt="Foto Aditya">
+                </div>
+
+                <div class="about-content">
+                    <h2 class="section-title">ABOUT ME</h2>
+                    <h3>Developer, Modder &amp; 3D Artist</h3>
+                    <p>
+                        Halo, saya Aditya Fakhruzi, mahasiswa Teknik Informatika di Universitas Pasundan.
+                        Saya memiliki minat besar di bidang pengembangan web (HTML5 &amp; CSS3),
+                        modifikasi serta pembuatan aset 3D untuk GTA V / FiveM, dan juga ilustrasi digital.
+                    </p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span>Nama:</span>
+                            <p>Aditya Fakhruzi Shihabuddin</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Domisili:</span>
+                            <p>Bandung, Indonesia</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Fokus:</span>
+                            <p>Web Dev, Modding, 3D &amp; Digital Art</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Email:</span>
+                            <p>aditya@email.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const navbar = document.querySelector('.navbar');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
 
 </body>
-
-<main>
-<section class="hero" id="hero">
-    <div class="hero-wm">
-        <span>DEVELOPER &bull; MODDER &bull; DIGITIAL ART &bull; 3D MODDELING &bull;</span>
-        <span>DEVELOPER &bull; MODDER &bull; DIGITIAL ART &bull; 3D MODDELING &bull;</span>
-    </div>
-    <p class="hero-role">Mahasiswa Teknik Informatika &bull; Universitas Pasundan</p>
-    <h1 class="hero-text">
-        ADITYA<br>FAKHRUZI
-    </h1>
-    <img src="img/dit.png" alt="Foto Aditya" class="hero-img">
-</section>
-
-</main>
 </html>
