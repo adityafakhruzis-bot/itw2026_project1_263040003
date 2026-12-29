@@ -220,7 +220,6 @@ body {
     color: #444;
 }
 
-/* Grid Biodata Singkat */
 .about-info {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
