@@ -31,7 +31,6 @@ body {
     transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease, backdrop-filter 0.3s ease;
 }
 
-/* Ditambahkan: tampilan navbar saat halaman di-scroll */
 .navbar.scrolled {
     background-color: rgba(255, 255, 255, 0.9);
     border-bottom: 1px solid rgba(8, 81, 156, 0.15);
@@ -140,7 +139,6 @@ body {
     letter-spacing: 0.5px;
 }
 
-
 .hero-img {
     position: absolute;
     bottom: 0;
@@ -156,7 +154,6 @@ body {
     -webkit-mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
     mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
 }
-
 
 .about {
     min-height: 100vh; 
@@ -193,7 +190,6 @@ body {
     box-shadow: 0 10px 25px rgba(8, 81, 156, 0.15);
     border: 3px solid #ffffff;
 }
-
 
 .about-content {
     flex: 1.5;
@@ -235,12 +231,10 @@ body {
     font-weight: 500;
 }
 
-/* [DITAMBAHKAN 1]: Sembunyikan lingkaran radio button bawaan */
 .about-content input[type="radio"] {
     display: none;
 }
 
-/* [DITAMBAHKAN 2]: Wadah tombol tab */
 .tab-nav {
     display: inline-flex;
     align-items: center;
@@ -252,7 +246,6 @@ body {
     margin-bottom: 28px;
 }
 
-/* [DITAMBAHKAN 3]: Tampilan tombol tab (non-aktif) */
 .tab-nav label {
     padding: 10px 22px;
     border-radius: 12px;
@@ -269,27 +262,23 @@ body {
     color: #08519c;
 }
 
-/* [DITAMBAHKAN 4]: Sembunyikan semua panel tab secara default */
 .tab-panel {
     display: none;
     animation: fadeTab 0.3s ease;
     min-height: 360px;
 }
 
-/* [DITAMBAHKAN 5]: Warna tombol tab saat aktif */
 #tab-about:checked ~ .tab-nav label[for="tab-about"],
 #tab-education:checked ~ .tab-nav label[for="tab-education"] {
-    background-color: #08519c; /* Ganti ke #c9f335 jika ingin hijau seperti gambar */
-    color: #ffffff;            /* Ganti ke #111111 jika background hijau */
+    background-color: #08519c;
+    color: #ffffff;
 }
 
-/* [DITAMBAHKAN 6]: Tampilkan panel sesuai tombol radio yang dicentang */
 #tab-about:checked ~ .tab-panels .panel-about,
-#tab-education:checked ~ .tab-panels .panel-education{
+#tab-education:checked ~ .tab-panels .panel-education {
     display: block;
 }
 
-/* [DITAMBAHKAN 7]: Animasi halus saat berpindah tab */
 @keyframes fadeTab {
     from {
         opacity: 0;
@@ -301,7 +290,6 @@ body {
     }
 }
 
-/* [DITAMBAHKAN 8]: Styling untuk konten di tab Education & Career */
 .timeline-item {
     padding-left: 16px;
     border-left: 3px solid #08519c;
@@ -418,6 +406,401 @@ body {
     border-radius: 999px;
 }
 
+.project {
+    min-height: 100vh;
+    width: 100%;
+    padding: 120px 15% 60px;
+    background-color: #f5f5f5;
+    color: #333;
+
+    display: flex;
+    align-items: flex-start;
+}
+
+.project-title {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 100px;
+    color: #08519c;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-top: 10px;
+}
+
+.project-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.project-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.project-header p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.project-container input[type="radio"] {
+    display: none;
+}
+
+.project-tab-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin: 0 auto 40px;
+    background-color: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 16px;
+    padding: 5px;
+    gap: 4px;
+}
+
+.project-tab-nav label {
+    padding: 10px 22px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #888888;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.project-tab-nav label:hover {
+    color: #08519c;
+}
+
+.project-panel {
+    display: none;
+    animation: fadeTab 0.3s ease;
+}
+
+#proj-web:checked ~ .project-tab-nav label[for="proj-web"],
+#proj-fivem:checked ~ .project-tab-nav label[for="proj-fivem"],
+#proj-art:checked ~ .project-tab-nav label[for="proj-art"] {
+    background-color: #08519c;
+    color: #ffffff;
+}
+
+#proj-web:checked ~ .project-panels .panel-web,
+#proj-fivem:checked ~ .project-panels .panel-fivem,
+#proj-art:checked ~ .project-panels .panel-art {
+    display: block;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(8, 81, 156, 0.12);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(8, 81, 156, 0.12);
+    border-color: #08519c;
+}
+
+.project-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background-color: #e9ecef;
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-img img {
+    transform: scale(1.05);
+}
+
+.project-info {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-category {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #08519c;
+    margin-bottom: 8px;
+}
+
+.project-info h3 {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #222;
+    margin-bottom: 10px;
+    line-height: 1.1;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.project-links {
+    display: flex;
+    gap: 12px;
+}
+
+.project-links a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: #08519c;
+    border: 1.5px solid #08519c;
+    padding: 6px 16px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.project-links a:hover {
+    background-color: #08519c;
+    color: #ffffff;
+}
+
+.contact {
+    min-height: 100vh;
+    width: 100%;
+    padding: 120px 15% 60px;
+    background-color: #ffffff;
+    color: #333;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-title {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 100px;
+    color: #08519c;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-top: 10px;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.contact-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px;
+}
+
+.contact-header p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.contact-info h3 {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: #08519c;
+    margin-bottom: 10px;
+}
+
+.contact-info > p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-bottom: 20px;
+    padding-left: 14px;
+    border-left: 3px solid #08519c;
+}
+
+.contact-item span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #08519c;
+    margin-bottom: 4px;
+}
+
+.contact-item a,
+.contact-item p {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #08519c;
+}
+
+.contact-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.contact-socials a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: #08519c;
+    border: 1.5px solid #08519c;
+    padding: 7px 16px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-socials a:hover {
+    background-color: #08519c;
+    color: #ffffff;
+}
+
+.contact-form {
+    background-color: #f5f5f5;
+    border: 1px solid rgba(8, 81, 156, 0.12);
+    border-radius: 16px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #08519c;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(8, 81, 156, 0.2);
+    border-radius: 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #333;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #08519c;
+    box-shadow: 0 0 0 3px rgba(8, 81, 156, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn-submit {
+    align-self: flex-start;
+    padding: 12px 28px;
+    background-color: #08519c;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #063d76;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .contact {
+        padding: 80px 8%;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .contact-form {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .project {
+        padding: 80px 8%;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-tab-nav label {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+}
+
 @media (max-width: 1024px) {
     .skill-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -453,7 +836,6 @@ body {
         grid-template-columns: 1fr;
     }
 
-    /* [DITAMBAHKAN 9]: Agar tombol tab rapi di tengah saat layar HP */
     .tab-nav {
         margin-left: auto;
         margin-right: auto;
@@ -464,5 +846,3 @@ body {
         font-size: 12px;
     }
 }
-
-
