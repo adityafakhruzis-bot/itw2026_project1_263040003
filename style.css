@@ -296,7 +296,7 @@ body {
 
 /* [DITAMBAHKAN 6]: Tampilkan panel sesuai tombol radio yang dicentang */
 #tab-about:checked ~ .tab-panels .panel-about,
-#tab-education:checked ~ .tab-panels .panel-education {
+#tab-education:checked ~ .tab-panels .panel-education{
     display: block;
 }
 
@@ -327,7 +327,101 @@ body {
     margin-bottom: 8px;
 }
 
+.skill {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 15% 60px;
+    background-color: #ffffff;
+    color: #333;
 
+    display: flex;
+    align-items: center;
+}
+
+.skill-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.skill-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px;
+}
+
+.skill-header p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.skill-card {
+    background-color: #f5f5f5;
+    border: 1px solid rgba(8, 81, 156, 0.12);
+    border-radius: 16px;
+    padding: 32px 26px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(8, 81, 156, 0.12);
+    border-color: #08519c;
+}
+
+.skill-card h3 {
+    font-family: 'Bebas Neue', 'Inter', sans-serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #08519c;
+    margin-bottom: 10px;
+}
+
+.skill-card .skill-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 22px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #08519c;
+    background-color: #ffffff;
+    border: 1px solid rgba(8, 81, 156, 0.2);
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+@media (max-width: 1024px) {
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .skill {
+        padding: 80px 8%;
+    }
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 @media (max-width: 900px) {
     .about {
