@@ -174,16 +174,18 @@ body {
     max-width: 1400px;
     margin: 0 auto;   
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 60px;
 }
 
 .about-img {
-    flex: 1;
+    flex: 0 0 380px;
+    align-self: flex-start;
 }
 
 .about-img img {
     width: 100%;
+    height: 480px;
     max-width: 380px;
     border-radius: 12px;
     display: block;
@@ -213,7 +215,9 @@ body {
     margin-bottom: 20px;
 }
 
-.about-content > p {
+/* [DIUBAH]: Dari '.about-content > p' menjadi '.tab-panel > p' 
+   karena paragraf <p> sekarang dibungkus di dalam .tab-panel */
+.tab-panel > p {
     font-size: 16px;
     line-height: 1.7;
     margin-bottom: 30px;
@@ -242,6 +246,89 @@ body {
     font-weight: 500;
 }
 
+/* [DITAMBAHKAN 1]: Sembunyikan lingkaran radio button bawaan */
+.about-content input[type="radio"] {
+    display: none;
+}
+
+/* [DITAMBAHKAN 2]: Wadah tombol tab */
+.tab-nav {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 16px;
+    padding: 5px;
+    gap: 4px;
+    margin-bottom: 28px;
+}
+
+/* [DITAMBAHKAN 3]: Tampilan tombol tab (non-aktif) */
+.tab-nav label {
+    padding: 10px 22px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #888888;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.tab-nav label:hover {
+    color: #08519c;
+}
+
+/* [DITAMBAHKAN 4]: Sembunyikan semua panel tab secara default */
+.tab-panel {
+    display: none;
+    animation: fadeTab 0.3s ease;
+    min-height: 360px;
+}
+
+/* [DITAMBAHKAN 5]: Warna tombol tab saat aktif */
+#tab-about:checked ~ .tab-nav label[for="tab-about"],
+#tab-education:checked ~ .tab-nav label[for="tab-education"] {
+    background-color: #08519c; /* Ganti ke #c9f335 jika ingin hijau seperti gambar */
+    color: #ffffff;            /* Ganti ke #111111 jika background hijau */
+}
+
+/* [DITAMBAHKAN 6]: Tampilkan panel sesuai tombol radio yang dicentang */
+#tab-about:checked ~ .tab-panels .panel-about,
+#tab-education:checked ~ .tab-panels .panel-education {
+    display: block;
+}
+
+/* [DITAMBAHKAN 7]: Animasi halus saat berpindah tab */
+@keyframes fadeTab {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* [DITAMBAHKAN 8]: Styling untuk konten di tab Education & Career */
+.timeline-item {
+    padding-left: 16px;
+    border-left: 3px solid #08519c;
+    margin-top: 15px;
+}
+
+.timeline-item span {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+
+
 @media (max-width: 900px) {
     .about {
         padding: 80px 8%;
@@ -259,6 +346,17 @@ body {
 
     .about-info {
         grid-template-columns: 1fr;
+    }
+
+    /* [DITAMBAHKAN 9]: Agar tombol tab rapi di tengah saat layar HP */
+    .tab-nav {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .tab-nav label {
+        padding: 8px 14px;
+        font-size: 12px;
     }
 }
 

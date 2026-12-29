@@ -41,36 +41,44 @@
                 </div>
 
                 <div class="about-content">
-                    <h2 class="section-title">ABOUT ME</h2>
-                    <h3>Developer, Modder &amp; 3D Artist</h3>
-                    <p>
-                        Halo, saya Aditya Fakhruzi, mahasiswa Teknik Informatika di Universitas Pasundan.
-                        Saya memiliki minat besar di bidang pengembangan web (HTML5 &amp; CSS3),
-                        modifikasi serta pembuatan aset 3D untuk GTA V / FiveM, dan juga ilustrasi digital.
-                    </p>
+                    <!-- [DITAMBAHKAN 1]: Input radio tersembunyi sebagai pemicu tab (CSS murni) -->
+                    <input type="radio" name="about-tab" id="tab-about" checked>
+                    <input type="radio" name="about-tab" id="tab-education">
 
-                    <div class="about-info">
-                        <div class="info-item">
-                            <span>Nama:</span>
-                            <p>Aditya Fakhruzi Shihabuddin</p>
-                        </div>
-                        <div class="info-item">
-                            <span>Domisili:</span>
-                            <p>Bandung, Indonesia</p>
-                        </div>
-                        <div class="info-item">
-                            <span>Fokus:</span>
-                            <p>Web Dev, Modding, 3D &amp; Digital Art</p>
-                        </div>
-                        <div class="info-item">
-                            <span>Email:</span>
-                            <p>aditya@email.com</p>
-                        </div>
+                    <!-- [DITAMBAHKAN 2]: Navigasi / tombol tab -->
+                    <div class="tab-nav">
+                        <label for="tab-about">ABOUT ME</label>
+                        <label for="tab-education">EDUCATION</label>
                     </div>
-                </div>
-            </div>
-        </section>
-    </main>
+
+                    <!-- [DITAMBAHKAN 3]: Pembungkus semua panel tab -->
+                    <div class="tab-panels">
+
+                        <!-- [DITAMBAHKAN 4]: Pembungkus konten asli kamu menjadi Panel 1 (ABOUT ME) -->
+                        <div class="tab-panel panel-about">
+                            <h2 class="section-title">ABOUT ME</h2>
+                            <h3>Developer &amp; Modder</h3>
+                            <p>
+                                Halo, saya Aditya Fakhruzi Shihabuddin, mahasiswa Teknik Informatika di Universitas Pasundan.
+                                Saya memiliki minat besar di bidang Web Dev,
+                                modifikasi serta pembuatan aset 3D untuk GTA V / FiveM, dan juga ilustrasi digital.
+                            </p>
+                        </div>
+
+                        <!-- [DITAMBAHKAN 5]: Panel 2 (EDUCATION) -->
+                        <div class="tab-panel panel-education">
+                            <h2 class="section-title">EDUCATION</h2>
+                            <div class="timeline-item">
+                                <h3>Universitas Pasundan</h3>
+                                <span>Teknik Informatika</span>
+                                <p>Mempelajari pengembangan web, pemodelan basis data, dan rekayasa perangkat lunak.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h3>SMK NEGRI 2 BANDUNG</h3>
+                                <span>Teknik Komputer Jaringan</span>
+                                <p>Mempelajari pengembangan web, pemodelan basis data, dan rekayasa perangkat lunak.</p>
+                            </div>
+                        </div>
 
     <script>
         const navbar = document.querySelector('.navbar');
