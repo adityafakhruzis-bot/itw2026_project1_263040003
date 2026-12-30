@@ -4,7 +4,7 @@ A lightweight, responsive, and minimalist static portfolio website. Built entire
 
 ![Portfolio Preview](./img/preview.webp)
 
-**Live Site:** [adityafakhruzis.github](fakruaditya.site)
+**Live Site:** [fakruaditya.site](fakruaditya.site)
 
 ---
 
